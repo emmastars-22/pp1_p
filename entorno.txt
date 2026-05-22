@@ -1,0 +1,16 @@
+primero se crea el entorno virtual python3 -m venv venv(2do es el nombre)
+segundo se activa:  source venv/bin/activate
+tercero se verifica que esté vacío: pip list (y a la izqueirda en la terminal dice (venv))
+cuarto pip install fastapi"[standard]"
+quinto pip list de nuevo y se verifica que estén las librerias
+sexto se crea el main/app.py al mismo nivel que la carpeta venv, no adentro
+septimo, luego del codigo se levanta el server, escribiendo en la terminal fastapi dev
+para salir simplemente con deactivate
+
+PARA GIT
+crear archivo .gitignore
+y dentro ponerle venv/ y __pycache__/ (venv es el nombre que le pones al entorno)
+estas carpetas se evita que se suban a git cuando haces push
+
+para crear el txt de requerimientos es pip freeze > requirements.txt
+para instalar desde el requeriments es pip install -r requirements.txt
